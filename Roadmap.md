@@ -5,7 +5,7 @@
   - add user location to state
 - with documentation (in Git Wiki instead of readthedocs)
 
-## Ready to start showcasing (until April 12 2018)
+## Ready to show community (until April 12 2018)
 - visual design iterated
 - responsive layout
   - redesigned menu bar
