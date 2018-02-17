@@ -5,12 +5,17 @@
   - add user location to state
 - with documentation (in Git Wiki instead of readthedocs)
 
-## Ready to start showcasing (until April 12)
+## Ready to start showcasing (until April 12 2018)
 - visual design iterated
-- responsive layout (Thanks Axel!)
+- responsive layout
+  - redesigned menu bar
+    - reorder elements
+    - on mobile, only search field, list toggle and menu toggle buttons visible 
+  - on mobile, list is a left toggled sidebar that appears *over the map/details*
+  - on mobile, menu is a right toggled sidebar that appears *over map/details/list* (menu contains city selection, language selection, app logo, more info button)
 - Google street view integration
 
-## Extras (May-June)
+## Extras (May-June 2018)
 - user location management (autolocation, change location)
 - advanced filters/sorting
 - multilingual
