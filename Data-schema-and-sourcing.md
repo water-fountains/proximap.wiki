@@ -13,8 +13,8 @@ The following fountain properties should be included in the data sets. In parant
 * `[construction year(s)]` (WD)
 * `[{artist(s)}]` (WD, OSM) _incl. link to artists' WD and Wikipedia page_
 * `artwork title` (WD) _some artists give their fountain a title_
-* `water source` (OSM, WD) _indicates whether spring water or normal water_
-* `{operator}` (WD*, OSM) _operator (e.g. WVZ), including link to website and contact info_
+* `water source` (WD) _indicates whether spring water or normal water. Although the info is sometimes available in OSM, this is the wrong place since only visible information should be contained in OSM (ideally)_
+* `{operator}` (WD*) _operator (e.g. WVZ), including link to website and contact info. Same remark as for 'water source'_
 * `operator id` (WD*) _object identifier used by operator_
 * `WikiData id` (WD, OSM)
 * `OpenStreetMap id` (OSM, WD)
