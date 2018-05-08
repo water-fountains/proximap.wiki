@@ -41,6 +41,10 @@ The following fountain properties should be included in the data sets. In parant
 
 Asterisk-marked tags should be used in combination with tag 'drinking_water'
 
+### Data Query
+OSM data can be queried using the Overpass Api, for example:
+`https://www.overpass-api.de/api/interpreter?data=[out:json];(node[man_made=drinking_fountain](47.317,8.42,47.432,8.66);node[amenity=drinking_water](47.317,8.42,47.432,8.66););out%20meta;`
+
 ### not used
 * ~ `waterway:water_point` _for boat refilling_
 * `man_made:water_well` _the excavation, but maybe sometimes misused_
