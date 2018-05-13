@@ -54,6 +54,9 @@ OSM data can be queried using the Overpass Api, for example:
 * `Q1630622: drinking fountain` _subclass of `fountain`_
 * `Q43483: water well` _often misused tag_
 
+# Data collection and conflation diagram
+![Data conflation scheme](https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png)
+
 # Questions 
 ## Questions for S Keller
 * Tips and contact for complex OSM queries
