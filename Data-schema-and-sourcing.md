@@ -5,7 +5,7 @@
 
 # Fountain data Schema (proposal)
 
-The following fountain properties should be included in the data sets. In parantheses, the probable source of the data is indicated, in order of priority. Asterisks indicate properties that may not yet be completely included in the data source). Square brackets indicate array values, curly brackets indicate object values, italics are comments.  
+The fountain objects should have the following properties should be included in the data sets. In parantheses, the probable source of the data is indicated, in order of priority. Asterisks indicate properties that may not yet be completely included in the data source). Square brackets indicate array values, curly brackets indicate object values, italics are comments.  
 * `[coordinates]` (OSM, WD) _in WGS84_
 * `fountain name` (WD, OSM) _name to be displayed as a header for the fountain's description_
 * `[aka]` (WD) _other given names of the fountain_
@@ -35,8 +35,6 @@ The following fountain properties should be included in the data sets. In parant
 * `amenity:water_point` _tap-type source_
 * `man_made:water_tap` _tap-type source_
 * `natural:spring`*
-* `amenity:toilets`*
-* `amenity:shelter`*
 * `amenity:watering_place`* _trough for animals_
 
 Asterisk-marked tags should be used in combination with tag 'drinking_water'
@@ -56,7 +54,11 @@ OSM data can be queried using the Overpass Api, for example:
 
 # Data collection and conflation diagram
 ![Data conflation scheme](https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png)
-[https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png](https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png)
+[https://www.lucidchart.com/documents/view/2f1ad22a-fa35-4ac0-8856-092db6a4d286](https://www.lucidchart.com/documents/view/2f1ad22a-fa35-4ac0-8856-092db6a4d286)
+
+## fountain config file
+### fountain data source config
+https://github.com/mmmatthew/datablue/blob/master/src/config/fountains.sources.json
 
 # Questions 
 ## Questions for S Keller
