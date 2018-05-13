@@ -56,6 +56,7 @@ OSM data can be queried using the Overpass Api, for example:
 
 # Data collection and conflation diagram
 ![Data conflation scheme](https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png)
+[https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png](https://www.lucidchart.com/publicSegments/view/fbd5eb93-ad45-4c2f-9502-17792052a63a/image.png)
 
 # Questions 
 ## Questions for S Keller
