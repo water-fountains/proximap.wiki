@@ -4,7 +4,7 @@ Proximap is a responsive web app for finding nearby public infrastructure, and u
 
 # Roadmap
 Because the projects are being developed in parallel, the development timeline of all projects are entangled.
-## Priority 1
+
 - End July 2018 - **datablue**: implement batch fountain collection and merging from OSM
   - multilingual-capable
   - accomodate for multiple conflicting property values
