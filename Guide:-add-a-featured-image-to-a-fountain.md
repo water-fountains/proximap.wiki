@@ -13,8 +13,8 @@ Take not of the following guidelines:
 # 3. Link your photo to the corresponding Wikidata page
 - A link to the fountain's Wikidata page can be found in the expandable details of the selected fountain.
 - If no Wikidata page for the fountain exists yet, then
- - first do a manual check that the page doesn't exist (if the coordinates are too inaccurate or if the fountain in OpenStreetMap does not link to the wikidata page, then the wikidata page cannot be matched)
- - create the page yourself (guide to be written)
+  - first do a manual check that the page doesn't exist (if the coordinates are too inaccurate or if the fountain in OpenStreetMap does not link to the wikidata page, then the wikidata page cannot be matched)
+  - create the page yourself (guide to be written)
 - On the fountain's Wikidata page, add a statement of type `image` and for the value, enter the name of the photo you uploaded to Wikimedia Commons (log in first if you have an account)
 - Save your changes
 # 4. Verify your changes
