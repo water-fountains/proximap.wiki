@@ -1,12 +1,12 @@
-Proximap is a responsive web app for finding nearby public infrastructure, and uses drinking fountains as a showcase example. It is developed alongside two other projects: 
+Proximap is a responsive web app for finding nearby public infrastructure, and uses drinking fountains as a showcase example. It is developed alongside two other projects:
 - [datablue](https://github.com/mmmatthew/datablue), a backend for collecting, merging, and serving federated fountain data.
 - [import2wikidata](https://github.com/mmmatthew/import2wikidata), a tool for importing fountain datasets into wikidata.
 
 # Contributing
 ## Improving fountain information
-The proximap app displays information collected from OpenStreetMap, Wikidata, Wikimedia Commons, and Wikipedia platforms. To update a fountain's information in the app, you will need to modify the appropriate entry in one or several of the platforms. 
+The proximap app displays information collected from OpenStreetMap, Wikidata, Wikimedia Commons, and Wikipedia platforms. To update a fountain's information in the app, you will need to modify the appropriate entry in one or several of the platforms.
 * [add a featured photo](https://github.com/water-fountains/proximap/wiki/Guide:-add-a-featured-image-to-a-fountain)
-* add multiple photos
+* [add multiple photos](https://github.com/water-fountains/proximap/wiki/Guide:-display-more-than-one-image-in-a-fountain's-gallery)
 # Roadmap
 Because the projects are being developed in parallel, the development timeline of all projects are entangled.
 
