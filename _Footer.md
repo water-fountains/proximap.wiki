@@ -1,0 +1,1 @@
+![fancy](https://github.com/water-fountains/wfplaceholder/blob/master/images/bg.jpg)
