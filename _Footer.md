@@ -1,1 +1,4 @@
-![fancy](https://github.com/water-fountains/wfplaceholder/blob/master/images/bg.jpg)
+
+***
+
+![logo](https://github.com/water-fountains/proximap/blob/develop/src/assets/logo.png#center)
