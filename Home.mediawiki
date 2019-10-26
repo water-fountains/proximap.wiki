@@ -9,3 +9,5 @@ Water-fountains.org is an open-source project and website where users can find a
 ### Background story
 > Back in 2015, I was on the City of Zurich's website when I stumbled across an amazing resource : a PDF file containing addresses for around 800 of the city's drinking water fountains! I was just getting interested in web mapping thanks to the inspiring work at Mapbox, so this was a perfect project to get started. I copied the data from the PDF into a text file, and found a free reverse geocoding tool online that provided approximate geographical coordinates for each water fountain address. This initial dataset was rudimentary and contained many errors, and the city of Zurich has since opened a high-quality dataset of all 1200 fountains.
 - _Matthew_
+
+See also [[Trouble-Shooting]]
