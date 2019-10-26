@@ -20,4 +20,4 @@ The map and GUI show nicely, but the fountains do not show :(
 
 ## Solution
 
-Be patient, even on a small region like http://localhost:4200/tr-be?l=de it takes a while until the blue load bar went 100% to the right
+Be patient, even on a small region like http://localhost:4200/tr-be?l=de, it takes a while until the blue load bar went 100% to the right
