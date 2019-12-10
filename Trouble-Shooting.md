@@ -27,6 +27,8 @@ Be patient, even on a small region like http://localhost:4200/tr-be?l=de, it tak
 trying to get to the host fails
 
 ## Symptoms
+https://travis-ci.org/water-fountains/proximap/builds/622560880
+
 root@water-fountains.org's password: 
 
  `No output has been received in the last 10m0s, this potentially indicates a stalled build or something wrong with the build itself.`
