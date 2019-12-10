@@ -29,7 +29,7 @@ trying to get to the host fails
 ## Symptoms
 root@water-fountains.org's password: 
 
- No output has been received in the last 10m0s, this potentially indicates a stalled build or something wrong with the build itself.
+ `No output has been received in the last 10m0s, this potentially indicates a stalled build or something wrong with the build itself.`
  
 
 ## Solution
