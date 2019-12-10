@@ -21,3 +21,17 @@ The map and GUI show nicely, but the fountains do not show :(
 ## Solution
 
 Be patient, even on a small region like http://localhost:4200/tr-be?l=de, it takes a while until the blue load bar went 100% to the right
+
+# travis deploy 
+
+trying to get to the host fails
+
+## Symptoms
+root@water-fountains.org's password: 
+
+ No output has been received in the last 10m0s, this potentially indicates a stalled build or something wrong with the build itself.
+ 
+
+## Solution
+
+https://docs.travis-ci.com/user/common-build-problems/#build-times-out-because-no-output-was-received
